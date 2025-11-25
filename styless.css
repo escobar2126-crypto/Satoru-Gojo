@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Century Gothic;
+}
+
+.card{
+    display: flex;
+    width: 18rem;
+    gap: 15px;
+
+}
+
+.contenedor1{
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form input{
+    border: 3px solid rgb(207, 95, 168);
+}
+
+.tarjeta{
+    border: 3px solid rgb(242, 7, 159);
+}
